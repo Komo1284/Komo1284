@@ -1,127 +1,126 @@
+<img width="100%" src="./assets/cover.jpg" alt="" />
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A2B,50:3E6B48,100:8DB07A&height=220&section=header&text=KOMOREBI&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20engineer%20shipping%20B2B%20SaaS%20across%20Korea%20%E2%86%94%20Japan&descAlignY=58&descSize=17" />
+<sub><b><code>FULL-STACK DEVELOPER</code></b> &nbsp;·&nbsp; (주)이지테이크 대리</sub>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=5E8C5A&center=true&vCenter=true&width=640&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94+%2F+%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF+%2F+Hello+%F0%9F%91%8B;Full-stack+%C2%B7+Mobile+%C2%B7+Infra+%E2%80%94+one+person%2C+whole+stack;Building+SaaS+for+food+safety%2C+docs+%26+publishing;AI-native+workflow+with+Claude+Code+%F0%9F%A4%96" />
+## 고객의 문제를 정리하고, AI와 함께 끝까지 만듭니다.
+
+일본과 한국의 고객사를 상대로 B2B SaaS, 웹, 모바일 앱을 기획부터 운영까지 맡고 있습니다.<br/>
+코드는 Claude Code에 많이 맡기고, 저는 요구사항을 정리하고 범위를 합의하고 결과를 확인하는 데 시간을 씁니다.
 
 <br/>
 
-<img src="https://img.shields.io/badge/Based_in-Korea_🇰🇷-1F3A2B?style=flat-square" /> <img src="https://img.shields.io/badge/Clients_in-Japan_🇯🇵-3E6B48?style=flat-square" /> <img src="https://img.shields.io/badge/Speaks-KO_·_JA_·_EN-5E8C5A?style=flat-square" /> <img src="https://img.shields.io/badge/Pair-Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<a href="https://island-fuchsia-d7d.notion.site/c9e28d38e75240029b3f33e61e6f7cac"><img src="https://img.shields.io/badge/Portfolio-C8693A?style=flat-square&logo=notion&logoColor=white" /></a> <a href="mailto:rkdgur96@gmail.com"><img src="https://img.shields.io/badge/Email-5E8C6A?style=flat-square&logo=gmail&logoColor=white" /></a> <img src="https://img.shields.io/badge/Claude_Code-3F3A36?style=flat-square&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/JLPT-N1-8A8A8A?style=flat-square" />
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h2>2년+</h2><sub>실무 경력<br/>2024.09 – 현재</sub></td>
+    <td align="center" width="25%"><h2>7</h2><sub>실무 프로젝트<br/>일본, 국내 고객</sub></td>
+    <td align="center" width="25%"><h2>16개</h2><sub>AI 지침을 둔 프로젝트<br/>같은 기준으로 AI와 작업</sub></td>
+    <td align="center" width="25%"><h2>N1</h2><sub>JLPT<br/>일본어로 회의와 문서 작성</sub></td>
+  </tr>
+</table>
 
 </div>
 
 <br/>
 
-## 🌿 About me
+### `01` &nbsp;일하는 방식
 
-> **KOMOREBI** (木漏れ日) — *sunlight filtering through leaves.*
-> I try to build software that feels the same way: quiet, warm, and quietly useful.
+**AI에게 맥락부터 줍니다.**
+프로젝트마다 고객사 구조, 역할 분담, 배포 절차, 문서 규칙을 정리한 지침 파일(CLAUDE.md)을 두고, 어느 프로젝트를 열어도 AI가 같은 기준으로 일하게 합니다.
 
-```ts
-const komorebi = {
-  role:      "Full-stack Engineer @ EZTake",
-  focus:     ["B2B SaaS", "Cross-platform apps", "Security & Ops"],
-  markets:   ["🇰🇷 Korea", "🇯🇵 Japan"],
-  shipping:  "web · iOS · Android — from one codebase when I can",
-  workflow:  "AI-native: I design & decide, Claude Code builds alongside",
-  offHours:  ["plants 🪴", "calm product design"],
-};
-```
+**결과는 근거와 함께 보고합니다.**
+고쳤다고만 하지 않고, 원본과 대조한 결과나 실제로 잰 처리 시간을 함께 보냅니다.
+
+**고객과는 문서로 합의합니다.**
+새 기능은 사양서와 확인 요청서로 범위를 먼저 정하고, 선택지가 있는 문제는 두 가지 안을 나란히 보여 드립니다.
+
+**반복되는 일은 자동화합니다.**
+회의록 작성, 진행 현황 기록, 서버 일일 점검처럼 매번 하는 일은 자동으로 돌아가게 만들어 둡니다.
 
 <br/>
 
-## 🚀 What I'm building now
+### `02` &nbsp;프로젝트
+
+<sub>최신순입니다. 이름을 누르면 포트폴리오에서 문제와 해결, 배운 점을 볼 수 있습니다. 회사 저장소라 코드는 비공개입니다.</sub>
 
 <table>
   <tr>
-    <th align="left">Project</th>
-    <th align="left">What it is</th>
-    <th align="left">Stack</th>
+    <td width="50%" valign="top">
+      <img src="./assets/migration.jpg" width="100%" /><br/>
+      <b><a href="https://island-fuchsia-d7d.notion.site/439a84517c2f811d8fbfd2fbf2673bf7">레거시 문서관리 시스템 데이터 이관</a></b><br/>
+      <sub>오래된 시스템을 쓰던 21개 회사의 문서를 업무를 멈추지 않고 새 플랫폼으로 옮기는 작업</sub><br/>
+      <sub><code>PostgreSQL</code> <code>Node.js</code> <code>Linux</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/typeset.jpg" width="100%" /><br/>
+      <b><a href="https://island-fuchsia-d7d.notion.site/439a84517c2f81b291baf01c383fd0e3">학술지 자동 조판 SaaS</a></b><br/>
+      <sub>학회지 Word 원고를 PDF와 XML로 자동 조판하는 엔진을 일본 인쇄 회사와 함께 웹 서비스로</sub><br/>
+      <sub><code>Next.js</code> <code>TypeScript</code> <code>AWS</code> <code>Python 엔진</code></sub>
+    </td>
   </tr>
   <tr>
-    <td>🏭 <b>Smart Platform</b><br/><sub>in production · v2.x</sub></td>
-    <td>All-in-one B2B platform for Japanese food manufacturers — document management, <b>HACCP</b> food-safety records, custom forms, AI assistant and IoT sensors, on a 4-tier org model (HQ → company → site → team).</td>
-    <td><sub>React Native · Expo (web/iOS/Android) · Node.js · PostgreSQL · AWS S3 · Claude API</sub></td>
+    <td width="50%" valign="top">
+      <img src="./assets/platform.jpg" width="100%" /><br/>
+      <b><a href="https://island-fuchsia-d7d.notion.site/439a84517c2f81d2a252f459912a74cf">식품 기업용 통합 업무 플랫폼</a></b><br/>
+      <sub>문서관리, HACCP 기록, 결재 양식, IoT 온도 수집, 전화 알림을 한 앱에 묶은 B2B SaaS</sub><br/>
+      <sub><code>React Native</code> <code>Expo</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Twilio</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/pubdata.jpg" width="100%" /><br/>
+      <b><a href="https://island-fuchsia-d7d.notion.site/439a84517c2f81b7826af03e9bc39e26">공공데이터 품질 개선</a></b><br/>
+      <sub>광역자치단체 30여 개 시스템의 데이터 품질 진단과 개선</sub><br/>
+      <sub><code>Python</code> <code>SQL</code></sub>
+    </td>
   </tr>
   <tr>
-    <td>📄 <b>Auto Typesetting SaaS</b><br/><sub>building</sub></td>
-    <td>Turning an academic-journal publisher's Word → PDF/XML typesetting engine into a multi-tenant SaaS — upload, job queue, conversion workers, and security-first hosting.</td>
-    <td><sub>Next.js 15 · React 19 · TypeScript · Tailwind · Python engine · Nginx · AWS</sub></td>
+    <td width="50%" valign="top">
+      <img src="./assets/stock.jpg" width="100%" /><br/>
+      <b><a href="https://island-fuchsia-d7d.notion.site/439a84517c2f81c49208c4cdf53e229b">일본 주가 수집 도구</a></b><br/>
+      <sub>정해진 시각의 주가를 모아 메모를 붙이고 엑셀로 내려받는 업무용 도구, 입사 후 처음 혼자 맡은 프로젝트</sub><br/>
+      <sub><code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/web.jpg" width="100%" /><br/>
+      <b><a href="https://island-fuchsia-d7d.notion.site/439a84517c2f81b7a74ecdeb84844aaf">기업·공공기관 홈페이지 운영</a></b><br/>
+      <sub>일본 기업과 국내 공공기관 홈페이지의 기능 개선, 서버 이전, 보안 대응</sub><br/>
+      <sub><code>PHP</code> <code>JSP</code> <code>MySQL</code> <code>Nginx</code></sub>
+    </td>
   </tr>
   <tr>
-    <td>🧪 <b>HACCP Data System</b><br/><sub>in production</sub></td>
-    <td>Food & equipment data system with scheduled HACCP reports and Excel exports, plus a store-published mobile companion app.</td>
-    <td><sub>Node.js · Express · MongoDB · React · Expo</sub></td>
-  </tr>
-  <tr>
-    <td>🔁 <b>Legacy → SaaS Migration</b><br/><sub>in progress</sub></td>
-    <td>Moving 20+ companies off an aging document system into the new platform — thousands of documents & attachments, zero lost files.</td>
-    <td><sub>PostgreSQL · Node.js · Linux</sub></td>
-  </tr>
-  <tr>
-    <td>📊 <b>Public Data Quality</b><br/><sub>2025 – 2026</sub></td>
-    <td>Data-quality diagnostics and open-data improvement for a Korean metropolitan government's public datasets.</td>
-    <td><sub>Python · SQL · data validation tooling</sub></td>
-  </tr>
-  <tr>
-    <td>🌐 <b>Corporate sites & ops</b><br/><sub>ongoing</sub></td>
-    <td>Client homepages, phone-notification service, server hardening and vulnerability response.</td>
-    <td><sub>PHP · Twilio · Nginx · Linux</sub></td>
+    <td width="50%" valign="top">
+      <img src="./assets/haccp.jpg" width="100%" /><br/>
+      <b><a href="https://island-fuchsia-d7d.notion.site/439a84517c2f81dfad27df7e6284622b">HACCP 기록 앱과 관리 시스템</a></b><br/>
+      <sub>일본 식품 현장의 위생 기록 앱과 국내 축산 기업의 HACCP 시스템 운영</sub><br/>
+      <sub><code>Node.js</code> <code>MongoDB</code> <code>React Native</code> <code>Expo</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/sikjipsa.jpg" width="100%" /><br/>
+      <b><a href="https://github.com/Komo1284/SikJipSa">식집사</a></b> &nbsp;<sub>사이드 프로젝트</sub><br/>
+      <sub>날씨에 맞춰 물 주기를 알려 주는 식물 관리 앱. 한국어, 영어, 일본어 지원</sub><br/>
+      <sub><code>Expo</code> <code>TypeScript</code> <code>Supabase</code> <code>Zustand</code></sub>
+    </td>
   </tr>
 </table>
 
 <br/>
 
-## 🪴 Side project
+### `03` &nbsp;기술
 
-**[SikJipSa (식집사)](https://github.com/Komo1284/SikJipSa)** — a calm plant-care app with weather-aware watering, in KO / EN / JA.
-<br/><sub>`Expo` · `TypeScript` · `Supabase` · `Zustand` · `Reanimated`</sub>
+<p>
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,python,java,spring,php&theme=light" /><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,aws,docker,nginx,linux,githubactions,git&theme=light" />
+</p>
 
-<br/>
-
-## 🤖 How I work
-
-- **AI-native development** — I treat Claude Code as a pair: I own architecture, specs and review; agents handle the heavy lifting, tests and docs. Custom hooks sync project status to Notion and turn meetings into minutes automatically.
-- **Ship the whole stack** — UI → API → DB → server → app stores. One engineer, end-to-end ownership.
-- **Security as a feature** — hardening, TLS, patching and vulnerability reports are part of the deliverable, not an afterthought.
-- **Built for Japan** — Japanese-first UX, bilingual reports (KO/JA), and close collaboration with Japanese clients.
+<img src="https://img.shields.io/badge/React_Native-3F3A36?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/Expo-3F3A36?style=flat-square&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/Twilio-3F3A36?style=flat-square&logo=twilio&logoColor=white" /> <img src="https://img.shields.io/badge/Claude_API-C8693A?style=flat-square&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/Claude_Code-C8693A?style=flat-square&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-C8693A?style=flat-square" />
 
 <br/>
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Frontend & Mobile**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css&theme=light" /><br/>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
-
-**Backend**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,spring,php&theme=light" />
-
-**Data**<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase&theme=light" />
-
-**Infra & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,nginx,linux,githubactions,git&theme=light" />
-
-**AI**<br/>
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/Claude_Code-191919?style=flat-square&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-3E6B48?style=flat-square" />
-
-</div>
-
-<br/>
-
-## 📊 Activity
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Komo1284&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=transparent&title_color=3E6B48&icon_color=5E8C5A&text_color=808080" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Komo1284&layout=compact&hide_border=true&theme=transparent&title_color=3E6B48&text_color=808080" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Komo1284&hide_border=true&theme=transparent&ring=5E8C5A&fire=1F3A2B&currStreakLabel=3E6B48" />
-</div>
+### `04` &nbsp;활동
 
 <div align="center">
   <picture>
@@ -132,14 +131,4 @@ const komorebi = {
 
 <br/>
 
-## 🔗 Connect
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-3E6B48?style=for-the-badge&logo=notion&logoColor=white)](https://island-fuchsia-d7d.notion.site/c9e28d38e75240029b3f33e61e6f7cac) [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rkdgur96@gmail.com)
-
-<sub>🌿 Last updated · December 2026</sub>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8DB07A,50:3E6B48,100:1F3A2B&height=120&section=footer" />
+<div align="center"><sub>2026년 12월 업데이트</sub></div>
